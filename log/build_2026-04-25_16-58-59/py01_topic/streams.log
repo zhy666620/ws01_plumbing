@@ -1,0 +1,42 @@
+[0.252s] Invoking command in '/home/zhy/ws01_plumbing/build/py01_topic': AMENT_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo LD_LIBRARY_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zhy/ws01_plumbing/build/py01_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:/home/zhy/ws01_plumbing/install/base_interfaces_demo/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/zhy/ws01_plumbing/build/py01_topic/build
+[0.372s] running develop
+[0.432s] Removing /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01-topic.egg-link (link to .)
+[0.448s] Invoked command in '/home/zhy/ws01_plumbing/build/py01_topic' returned '0': AMENT_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo LD_LIBRARY_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zhy/ws01_plumbing/build/py01_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:/home/zhy/ws01_plumbing/install/base_interfaces_demo/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/zhy/ws01_plumbing/build/py01_topic/build
+[0.449s] Invoking command in '/home/zhy/ws01_plumbing/src/py01_topic': AMENT_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo LD_LIBRARY_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zhy/ws01_plumbing/build/py01_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:/home/zhy/ws01_plumbing/install/base_interfaces_demo/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py01_topic build --build-base /home/zhy/ws01_plumbing/build/py01_topic/build install --record /home/zhy/ws01_plumbing/build/py01_topic/install.log --single-version-externally-managed install_data --force
+[0.551s] running egg_info
+[0.551s] writing ../../build/py01_topic/py01_topic.egg-info/PKG-INFO
+[0.551s] writing dependency_links to ../../build/py01_topic/py01_topic.egg-info/dependency_links.txt
+[0.551s] writing entry points to ../../build/py01_topic/py01_topic.egg-info/entry_points.txt
+[0.551s] writing requirements to ../../build/py01_topic/py01_topic.egg-info/requires.txt
+[0.551s] writing top-level names to ../../build/py01_topic/py01_topic.egg-info/top_level.txt
+[0.552s] reading manifest file '../../build/py01_topic/py01_topic.egg-info/SOURCES.txt'
+[0.552s] writing manifest file '../../build/py01_topic/py01_topic.egg-info/SOURCES.txt'
+[0.552s] running build
+[0.552s] running build_py
+[0.552s] copying py01_topic/demo04_listener_stu_py.py -> /home/zhy/ws01_plumbing/build/py01_topic/build/lib/py01_topic
+[0.552s] copying py01_topic/demo03_talker_stu_py.py -> /home/zhy/ws01_plumbing/build/py01_topic/build/lib/py01_topic
+[0.552s] running install
+[0.552s] running install_lib
+[0.553s] creating /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[0.553s] copying /home/zhy/ws01_plumbing/build/py01_topic/build/lib/py01_topic/__init__.py -> /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[0.553s] copying /home/zhy/ws01_plumbing/build/py01_topic/build/lib/py01_topic/demo04_listener_stu_py.py -> /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[0.553s] copying /home/zhy/ws01_plumbing/build/py01_topic/build/lib/py01_topic/demo02_listener_str_py.py -> /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[0.553s] copying /home/zhy/ws01_plumbing/build/py01_topic/build/lib/py01_topic/demo03_talker_stu_py.py -> /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[0.553s] copying /home/zhy/ws01_plumbing/build/py01_topic/build/lib/py01_topic/demo01_talker_str_py.py -> /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[0.553s] byte-compiling /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/__init__.py to __init__.cpython-310.pyc
+[0.553s] byte-compiling /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/demo04_listener_stu_py.py to demo04_listener_stu_py.cpython-310.pyc
+[0.553s] byte-compiling /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/demo02_listener_str_py.py to demo02_listener_str_py.cpython-310.pyc
+[0.553s] byte-compiling /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/demo03_talker_stu_py.py to demo03_talker_stu_py.cpython-310.pyc
+[0.554s] byte-compiling /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/demo01_talker_str_py.py to demo01_talker_str_py.cpython-310.pyc
+[0.554s] running install_data
+[0.554s] copying resource/py01_topic -> /home/zhy/ws01_plumbing/install/py01_topic/share/ament_index/resource_index/packages
+[0.554s] copying package.xml -> /home/zhy/ws01_plumbing/install/py01_topic/share/py01_topic
+[0.554s] running install_egg_info
+[0.555s] Copying ../../build/py01_topic/py01_topic.egg-info to /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic-0.0.0-py3.10.egg-info
+[0.555s] running install_scripts
+[0.565s] Installing demo01_talker_str_py script to /home/zhy/ws01_plumbing/install/py01_topic/lib/py01_topic
+[0.565s] Installing demo02_listener_str_py script to /home/zhy/ws01_plumbing/install/py01_topic/lib/py01_topic
+[0.565s] Installing demo03_talker_str_py script to /home/zhy/ws01_plumbing/install/py01_topic/lib/py01_topic
+[0.565s] Installing demo04_listener_str_py script to /home/zhy/ws01_plumbing/install/py01_topic/lib/py01_topic
+[0.565s] writing list of installed files to '/home/zhy/ws01_plumbing/build/py01_topic/install.log'
+[0.575s] Invoked command in '/home/zhy/ws01_plumbing/src/py01_topic' returned '0': AMENT_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo LD_LIBRARY_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zhy/ws01_plumbing/build/py01_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:/home/zhy/ws01_plumbing/install/base_interfaces_demo/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py01_topic build --build-base /home/zhy/ws01_plumbing/build/py01_topic/build install --record /home/zhy/ws01_plumbing/build/py01_topic/install.log --single-version-externally-managed install_data --force

@@ -1,0 +1,18 @@
+[0.268s] Invoking command in '/home/zhy/ws01_plumbing/build/py01_topic': AMENT_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo PYTHONPATH=/home/zhy/ws01_plumbing/build/py01_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zhy/ws01_plumbing/build/py01_topic/build --no-deps symlink_data
+[0.372s] running develop
+[0.435s] running egg_info
+[0.435s] writing py01_topic.egg-info/PKG-INFO
+[0.435s] writing dependency_links to py01_topic.egg-info/dependency_links.txt
+[0.435s] writing entry points to py01_topic.egg-info/entry_points.txt
+[0.435s] writing requirements to py01_topic.egg-info/requires.txt
+[0.435s] writing top-level names to py01_topic.egg-info/top_level.txt
+[0.436s] reading manifest file 'py01_topic.egg-info/SOURCES.txt'
+[0.436s] writing manifest file 'py01_topic.egg-info/SOURCES.txt'
+[0.437s] running build_ext
+[0.437s] Creating /home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01-topic.egg-link (link to .)
+[0.438s] Installing demo01_talker_str_py script to /home/zhy/ws01_plumbing/install/py01_topic/lib/py01_topic
+[0.438s] Installing demo02_listener_str_py script to /home/zhy/ws01_plumbing/install/py01_topic/lib/py01_topic
+[0.438s] 
+[0.438s] Installed /home/zhy/ws01_plumbing/build/py01_topic
+[0.438s] running symlink_data
+[0.452s] Invoked command in '/home/zhy/ws01_plumbing/build/py01_topic' returned '0': AMENT_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zhy/ws01_plumbing/install/base_interfaces_demo PYTHONPATH=/home/zhy/ws01_plumbing/build/py01_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhy/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zhy/ws01_plumbing/build/py01_topic/build --no-deps symlink_data
